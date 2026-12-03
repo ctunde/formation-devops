@@ -1,0 +1,7 @@
+app:
+  nom: mon-api
+  port: 8000
+  debug: false
+services:
+  - base
+  - cache
